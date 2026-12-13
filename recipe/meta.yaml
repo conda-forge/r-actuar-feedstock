@@ -3,7 +3,7 @@
 
 package:
   name: r-actuar
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 00c1667797822f7ec46d10675a09facf8c1aea3c582e0f7223fa6c9bf069f5d8
 
 build:
-  number: 0
+  number: 1
   skip: true  # [r_base == "4.0"]
   rpaths:
     - lib/R/lib/
